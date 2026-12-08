@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="Sameera Khaled Ahmed Al-Tashi — سميرة خالد أحمد الطشي" width="100%"/>
+<img src="assets/banner.svg" alt="Sameera Khaled Ahmed Al-Tashi" width="100%"/>
 
-<img src="assets/typing.svg" alt="Building IMTIDAD — preserving student projects" width="82%"/>
+<img src="assets/typing.svg" alt="Building software that matters" width="82%"/>
 
 <img src="assets/divider.svg" alt="" width="100%"/>
 
@@ -10,16 +10,15 @@
 
 ## About Me
 
-I'm **Sameera Khaled Ahmed Al-Tashi** (سميرة خالد أحمد الطشي), an Arabic-speaking software student at the **University of Science and Technology, Aden**. I lead **The Smart Loops** team in the **Shiraa 2026** hackathon, and I build practical software for students and universities — from desktop systems with real databases to interactive learning platforms.
+I'm **Sameera Khaled Ahmed Al-Tashi**, a software student at the **University of Science and Technology, Aden**. I lead teams, solve problems, and build practical software — from desktop systems with real databases to interactive learning platforms. I care about clean design, honest engineering, and products people actually enjoy using.
 
-أنا طالبة برمجيات وقائدة فريق، أبني أنظمة عملية تخدم الطلاب والجامعة، وأؤمن أن أفضل المشاريع لا ينبغي أن تموت بعد التسليم.
-
-## Featured Projects
+## Featured Work
 
 | Project | What it is | Tech |
 |---|---|---|
-| [**IMTIDAD — امتداد**](https://github.com/Sameera123eng/IMTIDAD-AI) | Academic project archive that preserves the best student projects across years, with review workflow, Project Passport, continuation lineage, and hybrid LLM AI | Java · JavaFX · Oracle |
 | [**CodeVerse Academy Platform**](https://github.com/Sameera123eng/codeverse-academy-platform) | Interactive coding-learning platform with lessons, a live sandbox, quizzes, progress tracking, and gamified levels | PHP · MySQL · JavaScript |
+
+**Focus areas:** desktop applications · databases · interactive learning · applied AI · polished user interfaces
 
 ## Tech Stack
 
@@ -39,9 +38,9 @@ I'm **Sameera Khaled Ahmed Al-Tashi** (سميرة خالد أحمد الطشي),
 
 ## Current Focus
 
-- **Shiraa 2026** — leading The Smart Loops and taking IMTIDAD through judging
 - Growing **CodeVerse** into a complete interactive learning platform
-- Deepening Java, databases, and applied AI in real university systems
+- Deepening Java, databases, and applied AI in real systems
+- Designing interfaces with cinematic motion and professional polish
 
 ## Connect
 
@@ -50,6 +49,6 @@ I'm **Sameera Khaled Ahmed Al-Tashi** (سميرة خالد أحمد الطشي),
 
 <div align="center">
 
-*لأن أفضل المشاريع لا ينبغي أن تموت بعد التسليم*
+*Learning, building, shipping.*
 
 </div>
