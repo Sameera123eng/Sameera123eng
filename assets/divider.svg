@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="44" viewBox="0 0 1200 44" role="img" aria-label="">
-<defs><linearGradient id="gold" x1="0" x2="1"><stop offset="0" stop-color="#c99a2e" stop-opacity="0"/><stop offset="0.5" stop-color="#f6d68a"/><stop offset="1" stop-color="#19d3c5" stop-opacity="0"/></linearGradient></defs>
-<path d="M0 22 Q 300 4 600 22 T 1200 22" fill="none" stroke="url(#gold)" stroke-width="2"><animate attributeName="d" values="M0 22 Q 300 4 600 22 T 1200 22;M0 22 Q 300 40 600 22 T 1200 22;M0 22 Q 300 4 600 22 T 1200 22" dur="6s" repeatCount="indefinite"/></path>
-<circle r="5" fill="#f6d68a"><animateMotion dur="7s" repeatCount="indefinite" path="M0 22 Q 300 4 600 22 T 1200 22"/></circle>
-<g transform="translate(600,22)"><rect x="-7" y="-7" width="14" height="14" fill="#0b3542" stroke="#f6d68a" stroke-width="1.6"><animateTransform attributeName="transform" type="rotate" values="45;225;405" dur="8s" repeatCount="indefinite"/></rect></g>
+<defs><linearGradient id="violet" x1="0" x2="1"><stop offset="0" stop-color="#7c3aed" stop-opacity="0"/><stop offset="0.5" stop-color="#f0abfc"/><stop offset="1" stop-color="#a855f7" stop-opacity="0"/></linearGradient></defs>
+<path d="M0 22 Q 300 4 600 22 T 1200 22" fill="none" stroke="url(#violet)" stroke-width="2"><animate attributeName="d" values="M0 22 Q 300 4 600 22 T 1200 22;M0 22 Q 300 40 600 22 T 1200 22;M0 22 Q 300 4 600 22 T 1200 22" dur="6s" repeatCount="indefinite"/></path>
+<circle r="5" fill="#e879f9"><animateMotion dur="7s" repeatCount="indefinite" path="M0 22 Q 300 4 600 22 T 1200 22"/></circle>
+<g transform="translate(600,22)"><rect x="-7" y="-7" width="14" height="14" fill="#2e1065" stroke="#e9d5ff" stroke-width="1.6"><animateTransform attributeName="transform" type="rotate" values="45;225;405" dur="8s" repeatCount="indefinite"/></rect></g>
 </svg>
