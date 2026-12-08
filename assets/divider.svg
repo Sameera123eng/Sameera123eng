@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="36" viewBox="0 0 1200 36" role="img" aria-label="divider">
+  <defs>
+    <linearGradient id="line" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0f766e" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#f2c94c"/>
+      <stop offset="100%" stop-color="#0f766e" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <path fill="none" stroke="url(#line)" stroke-width="2.5" d="M0,18 C200,4 400,32 600,18 C800,4 1000,32 1200,18">
+    <animate attributeName="d" dur="7s" repeatCount="indefinite"
+      values="M0,18 C200,4 400,32 600,18 C800,4 1000,32 1200,18;
+              M0,18 C200,32 400,4 600,18 C800,32 1000,4 1200,18;
+              M0,18 C200,4 400,32 600,18 C800,4 1000,32 1200,18"/>
+  </path>
+  <circle cy="18" r="4.5" fill="#f2c94c">
+    <animate attributeName="cx" values="30;1170;30" dur="11s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.08;0.5;0.58;1" dur="11s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="600" cy="18" r="5" fill="#0d4f57" stroke="#f2c94c" stroke-width="2">
+    <animate attributeName="r" values="4;6.5;4" dur="3s" repeatCount="indefinite"/>
+  </circle>
+</svg>

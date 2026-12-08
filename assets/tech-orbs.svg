@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="110" viewBox="0 0 900 110" role="img" aria-label="Java, JavaFX, Oracle, PHP, MySQL, Python, JavaScript">
+  <defs>
+    <radialGradient id="orb" cx="38%" cy="32%" r="75%">
+      <stop offset="0%" stop-color="#155e75"/>
+      <stop offset="100%" stop-color="#0b2a4a"/>
+    </radialGradient>
+  </defs>
+  <!-- floating tech orbs; each group bobs on its own rhythm -->
+  <g font-family="'Segoe UI', Arial, sans-serif" font-weight="700" text-anchor="middle">
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0 0;0 -9;0 0" dur="3.6s" repeatCount="indefinite"/>
+      <circle cx="80" cy="55" r="40" fill="url(#orb)" stroke="#f2c94c" stroke-opacity="0.8"/>
+      <text x="80" y="63" font-size="19" fill="#ffffff">Java</text>
+    </g>
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0 -7;0 3;0 -7" dur="4.2s" repeatCount="indefinite"/>
+      <circle cx="205" cy="55" r="40" fill="url(#orb)" stroke="#2dd4bf" stroke-opacity="0.8"/>
+      <text x="205" y="63" font-size="17" fill="#ffffff">JavaFX</text>
+    </g>
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0 2;0 -8;0 2" dur="3.9s" repeatCount="indefinite"/>
+      <circle cx="330" cy="55" r="40" fill="url(#orb)" stroke="#f2c94c" stroke-opacity="0.8"/>
+      <text x="330" y="63" font-size="17" fill="#ffffff">Oracle</text>
+    </g>
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0 -5;0 5;0 -5" dur="4.5s" repeatCount="indefinite"/>
+      <circle cx="455" cy="55" r="40" fill="url(#orb)" stroke="#2dd4bf" stroke-opacity="0.8"/>
+      <text x="455" y="63" font-size="19" fill="#ffffff">PHP</text>
+    </g>
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0 0;0 -10;0 0" dur="3.4s" repeatCount="indefinite"/>
+      <circle cx="580" cy="55" r="40" fill="url(#orb)" stroke="#f2c94c" stroke-opacity="0.8"/>
+      <text x="580" y="63" font-size="17" fill="#ffffff">MySQL</text>
+    </g>
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0 -8;0 2;0 -8" dur="4.8s" repeatCount="indefinite"/>
+      <circle cx="705" cy="55" r="40" fill="url(#orb)" stroke="#2dd4bf" stroke-opacity="0.8"/>
+      <text x="705" y="63" font-size="17" fill="#ffffff">Python</text>
+    </g>
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0 3;0 -7;0 3" dur="3.8s" repeatCount="indefinite"/>
+      <circle cx="828" cy="55" r="40" fill="url(#orb)" stroke="#f2c94c" stroke-opacity="0.8"/>
+      <text x="828" y="63" font-size="19" fill="#ffffff">JS</text>
+    </g>
+  </g>
+</svg>
