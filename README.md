@@ -10,13 +10,14 @@
 
 ## About Me
 
-I'm **Sameera Khaled Ahmed Al-Tashi**, a software student at the **University of Science and Technology, Aden**. I lead teams, solve problems, and build practical software — from desktop systems with real databases to interactive learning platforms. I care about clean design, honest engineering, and products people actually enjoy using.
+I'm **Sameera Khaled Ahmed Al-Tashi**, a software student at the **University of Science and Technology — Sana'a Branch**. I lead teams, solve problems, and build practical software — from desktop systems with real databases to interactive learning platforms. I care about clean design, honest engineering, and products people actually enjoy using.
 
 ## Featured Work
 
 | Project | What it is | Tech |
 |---|---|---|
 | [**CodeVerse Academy Platform**](https://github.com/Sameera123eng/codeverse-academy-platform) | Interactive coding-learning platform with lessons, a live sandbox, quizzes, progress tracking, and gamified levels | PHP · MySQL · JavaScript |
+| [**IMTIDAD**](https://github.com/Sameera123eng/IMTIDAD-AI) | JavaFX + Oracle university platform that preserves the best student projects across years, with AI-assisted Arabic search and review workflow | JavaFX · Oracle |
 
 **Focus areas:** desktop applications · databases · interactive learning · applied AI · polished user interfaces
 
