@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.svg?v=purple-1" alt="Sameera Khaled Ahmed Al-Tashi" width="100%"/>
+<img src="assets/banner.svg?v=purple-2" alt="Sameera Khaled Ahmed Al-Tashi" width="100%"/>
 
 <img src="assets/typing.svg?v=purple-1" alt="Building software that matters" width="82%"/>
 
