@@ -111,5 +111,5 @@
 <line x1="380" y1="226" x2="820" y2="226" stroke="url(#gold)" stroke-width="1.6"/>
 <circle cx="600" cy="226" r="4" fill="#f6d68a"><animate attributeName="r" values="3;6;3" dur="2.4s" repeatCount="indefinite"/></circle>
 <text x="600" y="260" text-anchor="middle" font-family="Verdana,Geneva,sans-serif" font-size="20" letter-spacing="5" fill="#e9d5ff">SOFTWARE STUDENT - TEAM LEADER - BUILDER</text>
-<text x="600" y="296" text-anchor="middle" font-family="Verdana,Geneva,sans-serif" font-size="17" letter-spacing="2" fill="#d8b4fe">University of Science and Technology, Aden</text>
+<text x="600" y="296" text-anchor="middle" font-family="Verdana,Geneva,sans-serif" font-size="17" letter-spacing="2" fill="#d8b4fe">University of Science and Technology — Sana'a Branch</text>
 </svg>
